@@ -1,0 +1,27 @@
+
+# Keil5 用户配置
+*.uvoptx
+*.uvguix.*
+
+# Keil5 编译输出
+/MDK-ARM/car1/*.axf
+/MDK-ARM/car1/*.hex
+/MDK-ARM/car1/*.o
+/MDK-ARM/car1/*.d
+/MDK-ARM/car1/*.crf
+/MDK-ARM/car1/*.map
+/MDK-ARM/car1/*.lnp
+/MDK-ARM/car1/*.dep
+/MDK-ARM/car1/*.htm
+/MDK-ARM/car1/*.lst
+/MDK-ARM/*.lst
+/MDK-ARM/*.htm
+
+# 临时文件
+*.bak
+*.tmp
+*.log
+
+# Windows 系统文件
+Thumbs.db
+Desktop.ini

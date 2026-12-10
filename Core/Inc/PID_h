@@ -1,0 +1,6 @@
+#ifndef PID_H
+#define PID_H
+
+float PID_Calculate(float error);
+
+#endif
